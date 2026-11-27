@@ -14,7 +14,7 @@ My Leetcode  solution in python with clean and beginner-friendly code
 
 | Solved | Easy | Medium | Hard |
 |--------:|------:|--------:|------:|
-| 89| 76 | 13 | 0 |
+| 90| 77 | 13 | 0 |
 
 ---
 
@@ -126,6 +126,7 @@ My LeetCode solutions in Python with clean and beginner-friendly code.
 | 1961| Check If String Is a Prefix of Array | Easy| Two Pointers | 
 | 1662| Check If Two String Arrays are Equivalent | Easy | Two Pointers , Strings, Array 
 | 1768 | Merge Strings Alternately | Easy | Two Pointers , String |
+|1678 | Goal Parser Interpretation | Easy | Strings|
 ## Daily Progress
 
 I solve at least one LeetCode problem every day and upload the solution here.
