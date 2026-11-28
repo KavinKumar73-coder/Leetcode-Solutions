@@ -14,7 +14,7 @@ My Leetcode  solution in python with clean and beginner-friendly code
 
 | Solved | Easy | Medium | Hard |
 |--------:|------:|--------:|------:|
-| 90| 77 | 13 | 0 |
+| 91| 78 | 13 | 0 |
 
 ---
 
@@ -127,6 +127,7 @@ My LeetCode solutions in Python with clean and beginner-friendly code.
 | 1662| Check If Two String Arrays are Equivalent | Easy | Two Pointers , Strings, Array 
 | 1768 | Merge Strings Alternately | Easy | Two Pointers , String |
 |1678 | Goal Parser Interpretation | Easy | Strings|
+| 88 | Merge Sorted Array | Easy | Two Pointers, List |
 ## Daily Progress
 
 I solve at least one LeetCode problem every day and upload the solution here.
