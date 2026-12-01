@@ -1,0 +1,24 @@
+# Approach : Sliding Window
+# Difficulty : Easy
+# Time Complexity : O(n0
+# Space Complexity : o(1)
+
+`python[]
+
+class Solution(object):
+    def findMaxAverage(self, nums, k):
+        current_sums=sum(nums[:k])
+        max_sums=current_sums
+        for i in range(k,len(nums)):
+            current_sums=current_sums-nums[i-k]+nums[i]
+            max_sums=max(max_sums,current_sums)
+        return float(max_sums)/k
+
+
+
+
+Input
+nums =[1,12,-5,-6,50,3]
+k = 4
+Output
+12.75000
