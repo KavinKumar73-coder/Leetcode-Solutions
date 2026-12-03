@@ -1,0 +1,24 @@
+# Approach : Two Pointers and Sliding window
+# Difficulty : Easy
+# Time Complexity : o(n)
+# Space Complexity : O(1)
+
+
+
+``python[]
+
+class Solution:
+    def minSubArrayLen(self, target, nums):
+        left = 0
+        count = 0
+        ans = float('inf')
+
+        for right in range(len(nums)):
+            count += nums[right]
+
+            while count >= target:
+                ans = min(ans, right - left + 1)
+                count -= nums[left]
+                left += 1
+
+        return 0 if ans == float('inf') else ans
