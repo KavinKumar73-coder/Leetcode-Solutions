@@ -14,7 +14,7 @@ My Leetcode  solution in python with clean and beginner-friendly code
 
 | Solved | Easy | Medium | Hard |
 |--------:|------:|--------:|------:|
-| 101| 87 | 14 | 0 |
+| 102| 88 | 14 | 0 |
 
 ---
 
@@ -130,6 +130,7 @@ My LeetCode solutions in Python with clean and beginner-friendly code.
 | 88 | Merge Sorted Array | Easy | Two Pointers, List |
 |643 | Maximum Average Subarray I | Easy | Sliding Window , Array |
 | 209 | Minimum Size Subarray Sum | Easy | Two pointers & Sliding Window |
+| 3884 | First Matching Character From Both Ends | Easy | Traversal |
 ## Daily Progress
 
 I solve at least one LeetCode problem every day and upload the solution here.
