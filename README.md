@@ -14,7 +14,7 @@ My Leetcode  solution in python with clean and beginner-friendly code
 
 | Solved | Easy | Medium | Hard |
 |--------:|------:|--------:|------:|
-| 103| 88 | 15 | 0 |
+| 104| 89 | 15 | 0 |
 
 ---
 
@@ -132,6 +132,7 @@ My LeetCode solutions in Python with clean and beginner-friendly code.
 | 209 | Minimum Size Subarray Sum | Easy | Two pointers & Sliding Window |
 | 3884 | First Matching Character From Both Ends | Easy | Traversal 
 | 67 | Permutation in String | Medium | Two Pointer , Sliding Window , hash map |
+| 242| Valid Anagram | Easy | Hashmaping |
 ## Daily Progress
 
 I solve at least one LeetCode problem every day and upload the solution here.
