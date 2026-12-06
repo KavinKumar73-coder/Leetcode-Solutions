@@ -1,0 +1,28 @@
+# Approach : Hasmapping, sorting
+# Difficulty : easy
+# Time Complexity : O(n)
+# Space Complexity : O(1)
+
+
+
+``python []
+
+class Solution(object):
+    def isAnagram(self, s, t):
+        if len(s)!=len(t):
+            return False
+        count={}
+        count1={}
+        for i,j in zip(s,t):
+            count[i]=count.get(i,0)+1
+            count1[j]=count1.get(j,0)+1
+        if count==count1:
+            return True
+        return False
+
+
+Input
+s ="anagram"
+t ="nagaram"
+Output
+true
