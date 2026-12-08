@@ -135,6 +135,7 @@ My LeetCode solutions in Python with clean and beginner-friendly code.
 | 242| Valid Anagram | Easy | Hashmaping |
 |680 | Valid Palindrome II | Easy | Two Pointers |
 | 705 | Design HashSet | Easy | Hashset |
+| 706 | Design HashMap | Easy | Hashmapping |
 ## Daily Progress
 
 I solve at least one LeetCode problem every day and upload the solution here.
