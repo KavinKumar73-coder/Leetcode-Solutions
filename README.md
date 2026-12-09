@@ -14,7 +14,7 @@ My Leetcode  solution in python with clean and beginner-friendly code
 
 | Solved | Easy | Medium | Hard |
 |--------:|------:|--------:|------:|
-| 107| 92 | 15 | 0 |
+| 108| 92 | 16 | 0 |
 
 ---
 
@@ -136,6 +136,7 @@ My LeetCode solutions in Python with clean and beginner-friendly code.
 |680 | Valid Palindrome II | Easy | Two Pointers |
 | 705 | Design HashSet | Easy | Hashset |
 | 706 | Design HashMap | Easy | Hashmapping |
+| 912 | Sort an Array | Medium | Array, Maxheap , BinaryTree |
 ## Daily Progress
 
 I solve at least one LeetCode problem every day and upload the solution here.
