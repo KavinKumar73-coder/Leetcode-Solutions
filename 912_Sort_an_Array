@@ -1,0 +1,38 @@
+# Approach : Max Heap, binarytree,sorting
+# Difficulty : Medium
+# Time Complexity : O(nlogn)
+# Space Complexity : O(1)
+
+
+`python[]
+class Solution(object):
+    def sortArray(self, nums):
+        n=len(nums)
+        def heapify(size,i):
+            while True:
+                largest=i
+                left=2*i + 1
+                right=2*i + 2
+                if left<size and nums[left]>nums[largest]:
+                    largest=left
+                if right<size and nums[right]>nums[largest]:
+                    largest=right
+                if largest==i:
+                    break
+                nums[i],nums[largest]=nums[largest],nums[i]
+                i=largest
+
+            
+
+        for i in range(n//2-1,-1,-1):
+            heapify(n,i)
+        for i in range(n-1,0,-1):
+            nums[0],nums[n-1]=nums[n-1],nums[0]
+            heapify(i,0)
+        return nums
+        
+Input
+nums =
+[5,2,3,1]
+Output
+[1,2,3,5]
