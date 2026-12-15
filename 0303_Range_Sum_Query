@@ -1,0 +1,27 @@
+# Approach : array , prefix Sum
+# Diificulty : Easy
+# Time Complexity : O(n)
+# Space Complexity : O(1)
+
+
+``python[]
+
+class NumArray(object):
+
+    def __init__(self, nums):
+        self.prefix=[0]
+        for i in nums:
+            self.prefix.append(self.prefix[-1]+i)
+       
+        
+        
+
+    def sumRange(self, left, right):
+        return self.prefix[right+1]-self.prefix[left]
+       
+        
+
+
+# Your NumArray object will be instantiated and called as such:
+# obj = NumArray(nums)
+# param_1 = obj.sumRange(left,right)
