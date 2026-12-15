@@ -14,7 +14,7 @@ My Leetcode  solution in python with clean and beginner-friendly code
 
 | Solved | Easy | Medium | Hard |
 |--------:|------:|--------:|------:|
-| 113| 96 | 17 | 0 |
+| 114| 97 | 17 | 0 |
 
 ---
 
@@ -139,6 +139,7 @@ My LeetCode solutions in Python with clean and beginner-friendly code.
 | 912 | Sort an Array | Medium | Array, Maxheap , BinaryTree |
 | 347 | Top K Frequent Elements | Medium | Bucket Sort , Hashtable |
 | 415 | Add Strings | Easy | Math , Strings |
+| 303 | Array Range Sum queries | Easy | Prefix Sum |
 ## Daily Progress
 
 I solve at least one LeetCode problem every day and upload the solution here.
