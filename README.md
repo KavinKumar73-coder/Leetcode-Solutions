@@ -14,7 +14,7 @@ My Leetcode  solution in python with clean and beginner-friendly code
 
 | Solved | Easy | Medium | Hard |
 |--------:|------:|--------:|------:|
-| 115| 97 | 18 | 0 |
+| 115| 97 | 20 | 0 |
 
 ---
 
@@ -141,6 +141,7 @@ My LeetCode solutions in Python with clean and beginner-friendly code.
 | 415 | Add Strings | Easy | Math , Strings |
 | 303 | Array Range Sum queries | Easy | Prefix Sum |
 | 238 | Product of Array Except Itself | Medium | Prefix |
+| 36 | Valid Sudoku | Medium | Set , Array |
 ## Daily Progress
 
 I solve at least one LeetCode problem every day and upload the solution here.
