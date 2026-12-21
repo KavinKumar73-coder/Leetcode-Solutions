@@ -143,6 +143,7 @@ My LeetCode solutions in Python with clean and beginner-friendly code.
 | 238 | Product of Array Except Itself | Medium | Prefix |
 | 36 | Valid Sudoku | Medium | Set , Array |
 | 128 | Longest Consecutive Sequence | Medium | Array , Hashtable |
+| 389 | Find The Difference | Easy | Xor |
 ## Daily Progress
 
 I solve at least one LeetCode problem every day and upload the solution here.
