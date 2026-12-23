@@ -14,7 +14,7 @@ My Leetcode  solution in python with clean and beginner-friendly code
 
 | Solved | Easy | Medium | Hard |
 |--------:|------:|--------:|------:|
-| 124| 99 | 24 | 1 |
+| 125| 100 | 24 | 1 |
 
 ---
 
@@ -145,6 +145,7 @@ My LeetCode solutions in Python with clean and beginner-friendly code.
 | 128 | Longest Consecutive Sequence | Medium | Array , Hashtable |
 | 389 | Find The Difference | Easy | Xor |
 | 189 | Rotate Array | Easy | Slicing |
+| 367 | Valid Perfect Square | Easy | Math |
 ## Daily Progress
 
 I solve at least one LeetCode problem every day and upload the solution here.
