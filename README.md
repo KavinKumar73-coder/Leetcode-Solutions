@@ -14,7 +14,7 @@ My Leetcode  solution in python with clean and beginner-friendly code
 
 | Solved | Easy | Medium | Hard |
 |--------:|------:|--------:|------:|
-| 125| 100 | 24 | 1 |
+| 127| 101 | 25 | 1 |
 
 ---
 
@@ -146,6 +146,7 @@ My LeetCode solutions in Python with clean and beginner-friendly code.
 | 389 | Find The Difference | Easy | Xor |
 | 189 | Rotate Array | Easy | Slicing |
 | 367 | Valid Perfect Square | Easy | Math |
+| 229 | Majority Elements | Medium | Hash Table , Dict |
 ## Daily Progress
 
 I solve at least one LeetCode problem every day and upload the solution here.
