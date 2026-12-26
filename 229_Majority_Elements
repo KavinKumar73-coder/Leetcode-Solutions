@@ -1,0 +1,26 @@
+# Approach : Hash table , Dict
+# Difficulty : Medium
+# Time COmplexity : O(n)
+# Space Complexity : O(n)
+
+
+``python [] 
+
+
+class Solution(object):
+    def majorityElement(self, nums):
+        res=[]
+        count={}
+        for i in nums:
+            count[i]=count.get(i,0)+1
+        for key,value in count.items():
+            if value>len(nums)//3:
+                res.append(key)
+        return res
+
+        
+
+
+
+        
+        
