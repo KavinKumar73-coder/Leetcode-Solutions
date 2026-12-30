@@ -1,0 +1,23 @@
+# Approach : counting
+# Difficulty : Easy
+# Time Complexity : O(n2)
+# Space Complexity : O(1)
+
+
+
+`python[]
+
+
+class Solution(object):
+    def kthDistinct(self, arr, k):
+        num=0
+        for i in range(len(arr)):
+            res=arr.count(arr[i])
+            if res==1:
+                num+=1
+                if num==k:
+                    return arr[i]
+        return ""
+            
+            
+        
