@@ -14,7 +14,7 @@ My Leetcode  solution in python with clean and beginner-friendly code
 
 | Solved | Easy | Medium | Hard |
 |--------:|------:|--------:|------:|
-| 127| 101 | 25 | 1 |
+| 135| 105 | 27| 2 |
 
 ---
 
@@ -147,6 +147,7 @@ My LeetCode solutions in Python with clean and beginner-friendly code.
 | 189 | Rotate Array | Easy | Slicing |
 | 367 | Valid Perfect Square | Easy | Math |
 | 229 | Majority Elements | Medium | Hash Table , Dict |
+| 278 | First Bad Version (POTD) | Easy | Binary Search |
 ## Daily Progress
 
 I solve at least one LeetCode problem every day and upload the solution here.
