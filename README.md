@@ -14,7 +14,7 @@ My Leetcode  solution in python with clean and beginner-friendly code
 
 | Solved | Easy | Medium | Hard |
 |--------:|------:|--------:|------:|
-| 135| 105 | 27| 2 |
+| 13|6 106 | 27| 2 |
 
 ---
 
@@ -148,6 +148,7 @@ My LeetCode solutions in Python with clean and beginner-friendly code.
 | 367 | Valid Perfect Square | Easy | Math |
 | 229 | Majority Elements | Medium | Hash Table , Dict |
 | 278 | First Bad Version (POTD) | Easy | Binary Search |
+| 1796 | Second Largest Digit in a String | Easy | Math |
 ## Daily Progress
 
 I solve at least one LeetCode problem every day and upload the solution here.
