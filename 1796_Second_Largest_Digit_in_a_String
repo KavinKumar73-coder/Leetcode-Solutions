@@ -1,0 +1,27 @@
+# Difficulty : Easy (POTD)
+# Time Complexity : O(n)
+# Space Complexity : O(1)
+
+
+
+class Solution(object):
+    def secondHighest(self, s):
+        first=-1
+        second=-1
+        for i in s:
+            if i.isdigit():
+                num=int(i)
+                if num>first:
+                    second=first
+                    first=num
+                elif num<first and num>second:
+                    second=num
+        return second
+       
+       
+        
+       Input
+s =
+"dfa12321afd"
+Output
+2
